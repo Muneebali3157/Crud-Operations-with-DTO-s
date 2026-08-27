@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36202.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Crud Operation with DTO", "Crud Operation with DTO.csproj", "{3FE3DBFE-6B6A-48E9-AB4B-38E562A531D9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3FE3DBFE-6B6A-48E9-AB4B-38E562A531D9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3FE3DBFE-6B6A-48E9-AB4B-38E562A531D9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3FE3DBFE-6B6A-48E9-AB4B-38E562A531D9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3FE3DBFE-6B6A-48E9-AB4B-38E562A531D9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A679D80A-27E6-423F-81E0-2211D9D521AF}
+	EndGlobalSection
+EndGlobal
