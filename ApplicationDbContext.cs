@@ -9,7 +9,7 @@ namespace Crud_Operation_with_DTO_s
         public ApplicationDbContext(DbContextOptions<ApplicationDbContext> options):base(options)
         {
         }
-        public DbSet<Product> Products { get; set; }
+        public DbSet<Product> Product { get; set; }
 
 
 
