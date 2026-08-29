@@ -11,8 +11,8 @@ using Npgsql.EntityFrameworkCore.PostgreSQL.Metadata;
 namespace Crud_Operation_with_DTO_s.Migrations
 {
     [DbContext(typeof(ApplicationDbContext))]
-    [Migration("20260827100529_Add_Product_Table")]
-    partial class Add_Product_Table
+    [Migration("20260828112752_InitialCreate")]
+    partial class InitialCreate
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -42,7 +42,7 @@ namespace Crud_Operation_with_DTO_s.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Products");
+                    b.ToTable("Product");
                 });
 #pragma warning restore 612, 618
         }

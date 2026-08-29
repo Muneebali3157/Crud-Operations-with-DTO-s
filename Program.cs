@@ -1,4 +1,6 @@
 using Crud_Operation_with_DTO_s;
+using Crud_Operation_with_DTO_s.Interface;
+using Crud_Operation_with_DTO_s.Services;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -8,6 +10,9 @@ var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
     options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection")));
+
+
+builder.Services.AddScoped<IProductService, ProductServices>();
 
 // Add services to the container.
 
